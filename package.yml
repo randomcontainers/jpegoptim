@@ -11,11 +11,11 @@ upstream:
   tag-pattern: '^v(\d+\.\d+\.\d+)$'
   version-template: '{1}'
   versioning: semver
-  version: 1.5.6
+  version: 1.5.7
   artifact:
     url: https://github.com/tjko/jpegoptim/releases/download/v{version}/jpegoptim-{version}.tar.gz
     signature: https://github.com/tjko/jpegoptim/releases/download/v{version}/jpegoptim-{version}.tar.gz.asc
-    sha256: 661a808dfffa933d78c6beb47a2937d572b9f03e94cbaaab3d4c0d72f410e9be
+    sha256: 2a445c03ec6cd9d0b2474ae2db039ff0a54554ebcf44e69e41d86c3e821dae92
 image:
   entrypoint: [jpegoptim]
   cmd: [--help]
